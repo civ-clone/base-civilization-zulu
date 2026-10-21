@@ -5,7 +5,7 @@ import { instance as attributeRegistryInstance } from '@civ-clone/core-civilizat
 Object.entries({
   people: 'Zulu',
   nation: 'Zulus',
-  colors: ['#FFFD1E', '#000'],
+  colors: ['#1B1B1B', '#F2E8D5'],
 }).forEach(([name, value]: [string, any]): void =>
   attributeRegistryInstance.register(new Attribute(Zulu, name, value))
 );

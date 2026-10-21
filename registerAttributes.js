@@ -6,6 +6,6 @@ const AttributeRegistry_1 = require("@civ-clone/core-civilization/AttributeRegis
 Object.entries({
     people: 'Zulu',
     nation: 'Zulus',
-    colors: ['#FFFD1E', '#000'],
+    colors: ['#1B1B1B', '#F2E8D5'],
 }).forEach(([name, value]) => AttributeRegistry_1.instance.register(new Attribute_1.default(Zulu_1.default, name, value)));
 //# sourceMappingURL=registerAttributes.js.map
